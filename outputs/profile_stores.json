@@ -1,0 +1,76 @@
+{
+  "filename": "inputs/stores.csv",
+  "rows": 10,
+  "columns": 5,
+  "columns_profile": {
+    "store_id": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 0,
+      "n_unique": 10,
+      "pct_null": 0.0,
+      "sample_values": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "store_name": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 0,
+      "n_unique": 10,
+      "pct_null": 0.0,
+      "sample_values": [
+        "Downtown Flagship",
+        "Westfield Mall",
+        "Harbor View",
+        "Peach Tree Center",
+        "Bayfront Store"
+      ]
+    },
+    "region": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 0,
+      "n_unique": 4,
+      "pct_null": 0.0,
+      "sample_values": [
+        "Northeast",
+        "Southeast",
+        "Midwest",
+        "West"
+      ]
+    },
+    "city": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 0,
+      "n_unique": 10,
+      "pct_null": 0.0,
+      "sample_values": [
+        "New York",
+        "Boston",
+        "Philadelphia",
+        "Atlanta",
+        "Miami"
+      ]
+    },
+    "state": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 0,
+      "n_unique": 9,
+      "pct_null": 0.0,
+      "sample_values": [
+        "NY",
+        "MA",
+        "PA",
+        "GA",
+        "FL"
+      ]
+    }
+  }
+}

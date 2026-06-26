@@ -1,0 +1,18 @@
+{
+  "filename": "products",
+  "rows": 20,
+  "columns": [
+    "_id",
+    "product_id",
+    "product_name",
+    "category",
+    "standard_price"
+  ],
+  "transformations": [
+    "fill_nulls",
+    "dedup",
+    "cast_types",
+    "surrogate_key"
+  ],
+  "layer": "silver"
+}

@@ -1,0 +1,19 @@
+{
+  "filename": "stores",
+  "rows": 10,
+  "columns": [
+    "_id",
+    "store_id",
+    "store_name",
+    "region",
+    "city",
+    "state"
+  ],
+  "transformations": [
+    "fill_nulls",
+    "dedup",
+    "cast_types",
+    "surrogate_key"
+  ],
+  "layer": "silver"
+}

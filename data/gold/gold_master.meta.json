@@ -1,0 +1,25 @@
+{
+  "filename": "gold_master",
+  "rows": 0,
+  "columns": [
+    "transaction_id",
+    "transaction_date",
+    "store_id",
+    "product_id",
+    "product_name",
+    "category",
+    "customer_segment",
+    "payment_method",
+    "store_name",
+    "region",
+    "city",
+    "state",
+    "_id",
+    "quantity",
+    "unit_price",
+    "total_amount",
+    "standard_price"
+  ],
+  "intent": "What is total revenue by region ?",
+  "layer": "gold"
+}

@@ -1,0 +1,20 @@
+{
+  "filename": "stores",
+  "rows": 10,
+  "columns": [
+    "store_id",
+    "store_name",
+    "region",
+    "city",
+    "state"
+  ],
+  "dtypes": {
+    "store_id": "str",
+    "store_name": "str",
+    "region": "str",
+    "city": "str",
+    "state": "str"
+  },
+  "source_file": "inputs/stores.csv",
+  "layer": "bronze"
+}

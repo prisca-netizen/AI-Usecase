@@ -1,0 +1,25 @@
+{
+  "filename": "sales_data",
+  "rows": 174,
+  "columns": [
+    "_id",
+    "transaction_id",
+    "transaction_date",
+    "store_id",
+    "product_id",
+    "product_name",
+    "category",
+    "quantity",
+    "unit_price",
+    "total_amount",
+    "customer_segment",
+    "payment_method"
+  ],
+  "transformations": [
+    "fill_nulls",
+    "dedup",
+    "cast_types",
+    "surrogate_key"
+  ],
+  "layer": "silver"
+}

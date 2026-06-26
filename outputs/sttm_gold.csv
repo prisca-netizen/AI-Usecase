@@ -1,0 +1,13 @@
+source_column,target_column,action,target_type,comments
+_id,_id,copy,int,
+transaction_id,transaction_id,copy,string,
+transaction_date,transaction_date,copy,string,
+store_id,store_id,copy,string,
+product_id,product_id,copy,string,
+product_name,product_name,copy,string,
+category,category,copy,string,
+quantity,quantity,aggregate,int,Consider aggregation
+unit_price,unit_price,copy,float,
+total_amount,total_amount,copy,float,
+customer_segment,customer_segment,copy,string,
+payment_method,payment_method,copy,string,

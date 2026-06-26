@@ -1,0 +1,63 @@
+{
+  "filename": "inputs/products.csv",
+  "rows": 20,
+  "columns": 4,
+  "columns_profile": {
+    "product_id": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 0,
+      "n_unique": 20,
+      "pct_null": 0.0,
+      "sample_values": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005"
+      ]
+    },
+    "product_name": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 0,
+      "n_unique": 20,
+      "pct_null": 0.0,
+      "sample_values": [
+        "iPhone 15",
+        "Samsung Galaxy S24",
+        "AirPods Pro",
+        "Sony WH-1000XM5",
+        "Levi's 501 Jeans"
+      ]
+    },
+    "category": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 0,
+      "n_unique": 5,
+      "pct_null": 0.0,
+      "sample_values": [
+        "Electronics",
+        "Apparel",
+        "Home & Kitchen",
+        "Sports",
+        "Beauty"
+      ]
+    },
+    "standard_price": {
+      "dtype": "float64",
+      "semantic": "float",
+      "n_nulls": 0,
+      "n_unique": 19,
+      "pct_null": 0.0,
+      "sample_values": [
+        999.99,
+        849.99,
+        249.99,
+        349.99,
+        69.99
+      ]
+    }
+  }
+}

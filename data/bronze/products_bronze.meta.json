@@ -1,0 +1,18 @@
+{
+  "filename": "products",
+  "rows": 20,
+  "columns": [
+    "product_id",
+    "product_name",
+    "category",
+    "standard_price"
+  ],
+  "dtypes": {
+    "product_id": "str",
+    "product_name": "str",
+    "category": "str",
+    "standard_price": "float64"
+  },
+  "source_file": "inputs/products.csv",
+  "layer": "bronze"
+}

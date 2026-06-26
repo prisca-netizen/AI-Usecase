@@ -1,0 +1,160 @@
+{
+  "filename": "inputs/sales_data.csv",
+  "rows": 186,
+  "columns": 11,
+  "columns_profile": {
+    "transaction_id": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 8,
+      "n_unique": 166,
+      "pct_null": 4.3,
+      "sample_values": [
+        "TXN10046",
+        "TXN10078",
+        "RET10009",
+        "RET10004",
+        "TXN10077"
+      ]
+    },
+    "transaction_date": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 0,
+      "n_unique": 116,
+      "pct_null": 0.0,
+      "sample_values": [
+        "01/15/2024",
+        "2024-01-17",
+        "2024-03-03",
+        "2024-02-20",
+        "2024-01-05"
+      ]
+    },
+    "store_id": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 5,
+      "n_unique": 10,
+      "pct_null": 2.69,
+      "sample_values": [
+        "S09",
+        "S10",
+        "S07",
+        "S06",
+        "S08"
+      ]
+    },
+    "product_id": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 0,
+      "n_unique": 20,
+      "pct_null": 0.0,
+      "sample_values": [
+        "P001",
+        "P014",
+        "P012",
+        "P016",
+        "P003"
+      ]
+    },
+    "product_name": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 0,
+      "n_unique": 20,
+      "pct_null": 0.0,
+      "sample_values": [
+        "iPhone 15",
+        "TRX Resistance Bands",
+        "Nespresso Machine",
+        "CamelBak Water Bottle",
+        "AirPods Pro"
+      ]
+    },
+    "category": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 0,
+      "n_unique": 21,
+      "pct_null": 0.0,
+      "sample_values": [
+        "Electronics",
+        "Sport",
+        "Home & Kitchen",
+        "Sports",
+        "Beauty"
+      ]
+    },
+    "quantity": {
+      "dtype": "int64",
+      "semantic": "integer",
+      "n_nulls": 0,
+      "n_unique": 11,
+      "pct_null": 0.0,
+      "sample_values": [
+        7,
+        -1,
+        -2,
+        3,
+        5
+      ]
+    },
+    "unit_price": {
+      "dtype": "float64",
+      "semantic": "float",
+      "n_nulls": 0,
+      "n_unique": 172,
+      "pct_null": 0.0,
+      "sample_values": [
+        1034.37,
+        55.79,
+        192.03,
+        193.82,
+        30.63
+      ]
+    },
+    "total_amount": {
+      "dtype": "float64",
+      "semantic": "float",
+      "n_nulls": 0,
+      "n_unique": 172,
+      "pct_null": 0.0,
+      "sample_values": [
+        7240.59,
+        390.53,
+        -192.03,
+        -387.64,
+        91.89
+      ]
+    },
+    "customer_segment": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 0,
+      "n_unique": 16,
+      "pct_null": 0.0,
+      "sample_values": [
+        "Loyal",
+        "Premium",
+        "Prem",
+        "Bgt",
+        "Standard"
+      ]
+    },
+    "payment_method": {
+      "dtype": "str",
+      "semantic": "string",
+      "n_nulls": 0,
+      "n_unique": 4,
+      "pct_null": 0.0,
+      "sample_values": [
+        "Apple Pay",
+        "PayPal",
+        "Debit Card",
+        "Credit Card"
+      ]
+    }
+  }
+}

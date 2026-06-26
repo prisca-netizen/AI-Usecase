@@ -1,0 +1,58 @@
+2026-06-22 13:07:38,720 - idamp.supervisor - INFO - === PHASE 1: Profile & Bronze STTM ===
+2026-06-22 13:07:38,746 - idamp.profiler - INFO - Profiled inputs/sales_data.csv: 186 rows, 11 columns
+2026-06-22 13:07:38,749 - idamp.profiler - INFO - Profile saved to outputs/profile_sales_data.json
+2026-06-22 13:07:38,766 - idamp.supervisor - INFO - Profiled: inputs/sales_data.csv
+2026-06-22 13:07:38,777 - idamp.profiler - INFO - Profiled inputs/products.csv: 20 rows, 4 columns
+2026-06-22 13:07:38,780 - idamp.profiler - INFO - Profile saved to outputs/profile_products.json
+2026-06-22 13:07:38,804 - idamp.supervisor - INFO - Profiled: inputs/products.csv
+2026-06-22 13:07:38,818 - idamp.profiler - INFO - Profiled inputs/stores.csv: 10 rows, 5 columns
+2026-06-22 13:07:38,822 - idamp.profiler - INFO - Profile saved to outputs/profile_stores.json
+2026-06-22 13:07:38,845 - idamp.supervisor - INFO - Profiled: inputs/stores.csv
+2026-06-22 13:07:38,848 - idamp.sttm - INFO - Generated STTM for layer 'bronze' with 11 columns
+2026-06-22 13:07:38,851 - idamp.sttm - INFO - STTM saved to outputs/sttm_bronze.csv
+2026-06-22 13:07:38,852 - idamp.supervisor - INFO - Generated Bronze STTM: outputs/sttm_bronze.csv
+2026-06-22 13:07:46,004 - idamp.supervisor - INFO - === PHASE 1: Profile & Bronze STTM ===
+2026-06-22 13:07:46,030 - idamp.profiler - INFO - Profiled inputs/sales_data.csv: 186 rows, 11 columns
+2026-06-22 13:07:46,032 - idamp.profiler - INFO - Profile saved to outputs/profile_sales_data.json
+2026-06-22 13:07:46,035 - idamp.supervisor - INFO - Profiled: inputs/sales_data.csv
+2026-06-22 13:07:46,043 - idamp.profiler - INFO - Profiled inputs/products.csv: 20 rows, 4 columns
+2026-06-22 13:07:46,046 - idamp.profiler - INFO - Profile saved to outputs/profile_products.json
+2026-06-22 13:07:46,049 - idamp.supervisor - INFO - Profiled: inputs/products.csv
+2026-06-22 13:07:46,059 - idamp.profiler - INFO - Profiled inputs/stores.csv: 10 rows, 5 columns
+2026-06-22 13:07:46,061 - idamp.profiler - INFO - Profile saved to outputs/profile_stores.json
+2026-06-22 13:07:46,064 - idamp.supervisor - INFO - Profiled: inputs/stores.csv
+2026-06-22 13:07:46,066 - idamp.sttm - INFO - Generated STTM for layer 'bronze' with 11 columns
+2026-06-22 13:07:46,068 - idamp.sttm - INFO - STTM saved to outputs/sttm_bronze.csv
+2026-06-22 13:07:46,068 - idamp.supervisor - INFO - Generated Bronze STTM: outputs/sttm_bronze.csv
+2026-06-22 13:07:46,209 - idamp.supervisor - INFO - === PHASE 2: Bronze Execute & Silver STTM ===
+2026-06-22 13:07:46,745 - idamp.supervisor - INFO - Bronze executed: data/bronze\sales_data_bronze.parquet
+2026-06-22 13:07:46,772 - idamp.supervisor - INFO - Bronze executed: data/bronze\products_bronze.parquet
+2026-06-22 13:07:46,799 - idamp.supervisor - INFO - Bronze executed: data/bronze\stores_bronze.parquet
+2026-06-22 13:07:47,442 - idamp.sttm - INFO - Generated STTM for layer 'silver' with 11 columns
+2026-06-22 13:07:47,445 - idamp.sttm - INFO - STTM saved to outputs/sttm_silver.csv
+2026-06-22 13:07:47,445 - idamp.supervisor - INFO - Generated Silver STTM: outputs/sttm_silver.csv
+2026-06-22 13:07:51,393 - idamp.supervisor - INFO - === PHASE 2: Bronze Execute & Silver STTM ===
+2026-06-22 13:07:51,415 - idamp.supervisor - INFO - Bronze executed: data/bronze\sales_data_bronze.parquet
+2026-06-22 13:07:51,448 - idamp.supervisor - INFO - Bronze executed: data/bronze\products_bronze.parquet
+2026-06-22 13:07:51,471 - idamp.supervisor - INFO - Bronze executed: data/bronze\stores_bronze.parquet
+2026-06-22 13:07:51,509 - idamp.sttm - INFO - Generated STTM for layer 'silver' with 11 columns
+2026-06-22 13:07:51,512 - idamp.sttm - INFO - STTM saved to outputs/sttm_silver.csv
+2026-06-22 13:07:51,513 - idamp.supervisor - INFO - Generated Silver STTM: outputs/sttm_silver.csv
+2026-06-22 13:07:51,697 - idamp.supervisor - INFO - === PHASE 3: Silver Execute & Gold STTM ===
+2026-06-22 13:07:51,750 - idamp.supervisor - INFO - Silver executed: data/silver\sales_data_silver.parquet
+2026-06-22 13:07:51,786 - idamp.supervisor - INFO - Silver executed: data/silver\products_silver.parquet
+2026-06-22 13:07:51,824 - idamp.supervisor - INFO - Silver executed: data/silver\stores_silver.parquet
+2026-06-22 13:07:51,845 - idamp.sttm - INFO - Generated STTM for layer 'gold' with 12 columns
+2026-06-22 13:07:51,847 - idamp.sttm - INFO - STTM saved to outputs/sttm_gold.csv
+2026-06-22 13:07:51,848 - idamp.supervisor - INFO - Generated Gold STTM: outputs/sttm_gold.csv
+2026-06-22 13:07:56,217 - idamp.supervisor - INFO - === PHASE 3: Silver Execute & Gold STTM ===
+2026-06-22 13:07:56,249 - idamp.supervisor - INFO - Silver executed: data/silver\sales_data_silver.parquet
+2026-06-22 13:07:56,269 - idamp.supervisor - INFO - Silver executed: data/silver\products_silver.parquet
+2026-06-22 13:07:56,292 - idamp.supervisor - INFO - Silver executed: data/silver\stores_silver.parquet
+2026-06-22 13:07:56,328 - idamp.sttm - INFO - Generated STTM for layer 'gold' with 12 columns
+2026-06-22 13:07:56,330 - idamp.sttm - INFO - STTM saved to outputs/sttm_gold.csv
+2026-06-22 13:07:56,331 - idamp.supervisor - INFO - Generated Gold STTM: outputs/sttm_gold.csv
+2026-06-22 13:07:56,521 - idamp.supervisor - INFO - === PHASE 4: Gold Execute & Report ===
+2026-06-22 13:07:56,644 - idamp.supervisor - INFO - Gold executed: data/gold\gold_master.parquet
+2026-06-22 13:07:56,691 - idamp.reporter - INFO - Report generated: outputs/report.html
+2026-06-22 13:07:56,692 - idamp.supervisor - INFO - Report generated: outputs/report.html
